@@ -1,4 +1,4 @@
-**Waterfall **- tootearenduse mudel, mis võimaldab ülesandeid lahendada järjestikuse plaani põhimõttel ilma eelnevate etappide juurde tagasi pöördumata
+**WaterFall** - tootearenduse mudel, mis võimaldab ülesandeid lahendada järjestikuse plaani põhimõttel ilma eelnevate etappide juurde tagasi pöördumata
 
 ## Waterfalli eelised
 
