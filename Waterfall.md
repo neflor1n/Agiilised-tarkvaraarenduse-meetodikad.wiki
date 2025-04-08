@@ -17,3 +17,13 @@
 
 
 # Kuidas aru saada, et Waterfall sobib projekti jaoks
+
+Kaskaadsüsteemi ei tohiks allahinnata. See on ajaproovile vastu pidanud ja seda saab vabalt rakendada paljudes tööstusharudes. Kaskaadsüsteem sobib, kui:
+
+on selge arusaam lõpptulemusest ja seda ei mõjuta tööprotsessi käigus miski;
+rahalised vahendid ja aeg on piisavad ühe suure projekti elluviimiseks;
+kogu projekti ja selle etappide kohta on vaja üksikasjalikku ja põhjalikku dokumentatsiooni;
+nõutav on järjekindla plaani range järgimine;
+märkimisväärne osa projektitööst on allhanke korras.
+
+Kursuste käigus õpitakse rakendama tegevusvaldkonnast lähtuvaid juhtimissüsteeme, koostama korrektselt tööplaani ja määratlema meeskonna eesmärgid.
