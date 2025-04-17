@@ -130,3 +130,8 @@ Inkrementaalne mudel hõlmab süsteemi ehitamist väikeste, hallatavate osade (i
 *      Kui on oluline varajane töötava tarkvara tarnimine.
 
 *      Kui arendusmeeskond saab töötada mitme osa kallal paralleelselt.
+
+
+# Kokkuvõte / Summary
+
+Iteratiivne ja inkrementaalne mudel on tõhusad tarkvaraarenduse meetodid, mida sageli kombineeritakse. Selline lähenemine võimaldab toota kvaliteetset tarkvara samm-sammult, säilitades samal ajal paindlikkuse ja reageerimisvõime muutuvatele nõuetele. Seda lähenemist kasutatakse laialdaselt agiilsetes metoodikates nagu Scrum ja Extreme Programming (XP).
