@@ -7,3 +7,54 @@ The Iterative and Incremental Approach is a software development methodology tha
 
 This approach is fundamental in Agile methodologies, promoting flexibility, adaptability, and continuous enhancement of the software product.
 
+# 🔁 Iterative Approach
+## 📌 Definition
+The Iterative Approach involves developing the software in repeated cycles. Each iteration encompasses planning, designing, implementing, and testing, enabling teams to refine the product progressively.
+
+## ✅ Advantages
+
+* Early Detection of Issues: Regular testing in each iteration helps in identifying and resolving defects promptly.
+
+* Flexibility: Accommodates changes in requirements even late in the development process.
+
+* Continuous Feedback: Stakeholders can provide input after each iteration, ensuring the product aligns with user needs.
+
+## ❌ Disadvantages
+
+* Resource Intensive: Requires significant resources for planning and executing multiple iterations.
+
+* Complexity Management: Managing numerous iterations can become complex without proper coordination.
+
+
+# ➕ Incremental Approach
+## 📌 Definition
+The Incremental Approach entails constructing the software in segments, where each increment adds specific functionality. This method allows for partial implementation of the system, delivering functional components early in the development cycle.
+
+## ✅ Advantages
+* Early Delivery: Provides working software early, enhancing user engagement and feedback.
+
+* Risk Mitigation: Smaller increments make it easier to identify and address risks promptly.
+
+* Simplified Testing: Testing smaller components is more manageable and efficient.
+
+## ❌ Disadvantages
+
+* Integration Challenges: Combining various increments can be complex and may require additional effort.
+
+* Requirement Stability: Assumes that requirements are well-understood and stable, which may not always be the case.
+
+## 🔄 Combined Iterative and Incremental Approach
+
+In practice, combining both iterative and incremental approaches can be highly effective. This hybrid model allows for building the system in increments while also refining each increment through iterations. It leverages the strengths of both methods, promoting adaptability and continuous improvement.​
+
+## 📌 When to Use
+
+* Iterative Approach: Suitable when requirements are not fully known at the outset and are expected to evolve.
+
+* Incremental Approach: Ideal when the project requires early delivery of functional components and has well-understood requirements.
+
+* Combined Approach: Best for complex projects that demand both early delivery and flexibility to accommodate changes.
+
+# Iteratiivne ja Inkrementaalne lähenemine
+
+## 📘 Sissejuhatus
