@@ -1,12 +1,12 @@
 The Waterfall model is a product development methodology that enables tasks to be addressed in a sequential plan without returning to previous stages.​
 
-# ** Advantages of the Waterfall Model**
-  ## ** 1) Precise and Detailed Work Plan**
+# Advantages of the Waterfall Model
+  ## 1) Precise and Detailed Work Plan
        This is the system's main advantage: during the analysis phase, all processes are thoroughly examined, potential risks are considered, 
        and responsibilities are assigned. Every activity is well-thought-out and documented, leaving performers to simply follow the plan.
-   ## **2) Understanding of Deadlines and Budget Costs**
+   ## 2) Understanding of Deadlines and Budget Costs
        Alongside work stages, financial costs required by the team are calculated. This is convenient for both performers and clients, reducing the risk 
        of unexpected expenses. The project's completion date is also known in advance; only force majeure can affect it.
-   ## **3) No Costs for Internal Team Communication**
+   ## 3) No Costs for Internal Team Communication
        Performers don't need to delve into the work process from scratch—it's sufficient to carry out actions according to the plan. This is important, 
        for example, when new people join the team.
