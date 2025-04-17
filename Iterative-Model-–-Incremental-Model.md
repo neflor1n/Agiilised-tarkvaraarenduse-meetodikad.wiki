@@ -7,16 +7,10 @@ The Iterative Model is a software development approach that focuses on refining 
 
 The Incremental Model involves building the system in small, manageable sections (increments). Each increment adds functional components to the system, gradually building up to the complete product.​
 
-Aspect	Iterative Model	Incremental Model
-Focus	Refinement through repeated cycles	Building functional components step by step
-Development Approach	Develop the entire system and improve it iteratively	Develop parts of the system and integrate them
-Feedback Integration	Feedback after each iteration	Feedback after each increment
-Risk Management	Risks identified and addressed in each iteration	Risks managed as each increment is developed
-Flexibility	High adaptability to changes	Changes can be incorporated in subsequent increments
-Advantages and Disadvantages
-Iterative Model
 
-Advantages:
+# Advantages and Disadvantages
+
+## Advantages:
 
     Early detection of issues through regular testing.
 
@@ -24,7 +18,7 @@ Advantages:
 
     Continuous user feedback enhances product quality.​
 
-Disadvantages:
+## Disadvantages:
 
     Requires comprehensive planning for each iteration.
 
@@ -32,9 +26,9 @@ Disadvantages:
 
     Complexity in managing multiple iterations.​
 
-Incremental Model
+# Incremental Model
 
-Advantages:
+## Advantages:
 
     Delivers functional software early in the development process.
 
@@ -42,7 +36,7 @@ Advantages:
 
     Simplifies risk management by focusing on individual increments.​
 
-Disadvantages:
+## Disadvantages:
 
     Requires a clear and complete definition of the entire system upfront.
 
@@ -50,8 +44,8 @@ Disadvantages:
 
     Changes in requirements can be challenging to implement in later stages.​
 
-When to Use
-Iterative Model
+# When to Use
+## Iterative Model
 
     When requirements are not well understood at the beginning.
 
@@ -59,7 +53,7 @@ Iterative Model
 
     Large and complex projects where refinement is essential.​
 
-Incremental Model
+## Incremental Model
 
     When requirements are well-defined and understood.
 
@@ -67,6 +61,72 @@ Incremental Model
 
     When resources are available to develop and test increments separately.​
 
-Combined Approach
+# Combined Approach
 
 In practice, combining both iterative and incremental approaches can be beneficial. This hybrid model allows for building the system in increments while also refining each increment through iterations. This approach is commonly used in Agile methodologies, such as Scrum, to enhance flexibility and product quality.
+
+
+# Iteratiivne mudel – Inkrementaalne mudel
+## Ülevaade
+
+## Iteratiivne mudel
+
+Iteratiivne mudel on tarkvaraarenduse lähenemisviis, mis keskendub toote täiustamisele korduvate tsüklite (iteratsioonide) kaudu. Iga iteratsioon hõlmab planeerimist, disaini, rakendamist ja testimist, võimaldades pidevat täiustamist tagasiside põhjal.​
+
+## Inkrementaalne mudel
+
+Inkrementaalne mudel hõlmab süsteemi ehitamist väikeste, hallatavate osade (inkrementide) kaupa. Iga inkrement lisab süsteemile funktsionaalseid komponente, ehitades järk-järgult täieliku toote.​
+
+# Eelised ja puudused
+## Iteratiivne mudel
+
+### Eelised:
+
+*     Probleemide varajane avastamine regulaarse testimise kaudu.
+
+*     Paindlikkus nõuete muutuste suhtes.
+
+*     Pidev kasutajate tagasiside parandab toote kvaliteeti.​
+
+### Puudused:
+
+*     Iga iteratsiooni jaoks on vaja põhjalikku planeerimist.
+
+*     Võib nõuda rohkem ressursse.
+
+*     Mitme iteratsiooni haldamine võib olla keeruline.​
+
+## Inkrementaalne mudel
+
+### Eelised:
+
+*     Funktsionaalne tarkvara tarnitakse varakult arendusprotsessis.
+
+*     Väiksemate komponentide testimine ja silumine on lihtsam.
+
+*     Lihtsustab riskijuhtimist, keskendudes individuaalsetele inkrementidele.​
+
+### Puudused:
+
+*     Vajab kogu süsteemi selget ja täielikku määratlust alguses.
+
+*     Inkrementide integreerimine võib olla keeruline.
+
+*     Nõuete muudatused võivad hilisemates etappides olla keerulised rakendada.
+
+# Millal kasutada
+## Iteratiivne mudel
+
+     * Kui nõuded ei ole arenduse alguses täielikult selged.
+
+*      Kui projekt nõuab regulaarset tagasisidet ja paindlikkust.
+
+*      Kui tegu on suure ja keerulise projektiga, mis vajab pidevat täiustamist.
+
+## Inkrementaalne mudel
+  
+*      Kui nõuded on selged ja stabiilsed.
+
+*      Kui on oluline varajane töötava tarkvara tarnimine.
+
+*      Kui arendusmeeskond saab töötada mitme osa kallal paralleelselt.
