@@ -16,3 +16,6 @@ The Waterfall model is a product development methodology that enables tasks to b
   ## 1) The System Is Not Ready to Be Flexible
        The main issue is that it's impossible to predict all project complexities in advance. Suppose an error discovered during the development 
        or testing phase poses a risk of completely halting work and starting over. This results in wasted time and money.
+  ## 2) The Client Is Not Involved in the Development and Testing Phases
+       The project customer is presented only with the final result, which they may or may not accept. Sometimes, comments are needed in the middle 
+       of the work.
