@@ -58,3 +58,30 @@ In practice, combining both iterative and incremental approaches can be highly e
 # Iteratiivne ja Inkrementaalne lähenemine
 
 ## 📘 Sissejuhatus
+Iteratiivne ja inkrementaalne lähenemine on tarkvaraarenduse metoodika, mis ühendab kahte olulist kontseptsiooni:
+
+* Iteratiivne arendus: Keskendub toote täiustamisele korduvate tsüklite kaudu, võimaldades pidevat täiustamist tagasiside põhjal.
+
+* Inkrementaalne arendus: Hõlmab süsteemi ehitamist väikeste, hallatavate osade kaupa, kus iga inkrement lisab süsteemile funktsionaalseid komponente.
+
+See lähenemine on oluline osa Agiilsetest metoodikatest, edendades paindlikkust, kohanemisvõimet ja tarkvaratoote pidevat täiustamist.
+
+## 🔁 Iteratiivne lähenemine
+
+## 📌 Definitsioon
+
+Iteratiivne lähenemine hõlmab tarkvara arendamist korduvate tsüklite kaudu. Iga iteratsioon sisaldab planeerimist, disaini, rakendamist ja testimist, võimaldades meeskondadel toodet järk-järgult täiustad
+
+## ✅ Eelised
+
+* Probleemide varajane avastamine: Regulaarne testimine igas iteratsioonis aitab defekte kiiresti tuvastada ja lahendada.
+
+* Paindlikkus: Võimaldab nõuete muutmist isegi arendusprotsessi hilises etapis.
+
+* Pidev tagasiside: Huvigrupid saavad pärast iga iteratsiooni tagasisidet anda, tagades, et toode vastab kasutajate vajadustele
+
+##❌ Puudused
+
+* Ressursimahukas: Nõuab märkimisväärseid ressursse mitme iteratsiooni planeerimiseks ja läbiviimiseks.
+
+* Kompleksne haldamine: Mitme iteratsiooni haldamine võib ilma korraliku koordineerimiseta muutuda keeruliseks.
