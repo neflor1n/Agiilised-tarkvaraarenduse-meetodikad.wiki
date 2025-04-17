@@ -1,9 +1,8 @@
 The Agile Manifesto is based on 12 principles that guide teams in developing software flexibly and in collaboration with the customer.​
+## 1) Customer Satisfaction
+   Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
 
-    ## 1) Customer Satisfaction
-    Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
-
-    ## 2) Welcoming Changing Requirements
+## 2) Welcoming Changing Requirements
     We welcome changing requirements, even late in development. Agile processes harness change for the customer's competitive advantage.
 
     ## 3) Frequent Delivery of Software
